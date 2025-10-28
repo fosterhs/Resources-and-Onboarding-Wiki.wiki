@@ -1,0 +1,1 @@
+Welcome to the Foster High School TinkRex 8051 Robotics Club! We are glad to have you interested in our robotics club. There are many different roles and skills needed on the team.
