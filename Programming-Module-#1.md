@@ -1,0 +1,3 @@
+If you are new to programming, start with learning in code academy: 
+
+https://www.codecademy.com/enrolled/courses/learn-java
