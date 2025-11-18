@@ -13,3 +13,4 @@
 5. Find “ private final SendableChooser<String> m_chooser = new SendableChooser<>(); ” around line 20-24
      a. Make a new line directly after it to be able to use a controller , “ XboxController variable = new XboxController(0); “ ‘variable’ being anything you want to name the XboxController to be able to use it within your code! We recommend making it specific like “Controller”
 
+Completion Criteria: Show a mentor that you have correctly installed WPIlib.
